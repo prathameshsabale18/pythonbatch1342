@@ -40,7 +40,7 @@ class student_info:
     def getalldata(self):
 
         cur = self.con.cursor()
-        cur.execute("select*from students",{})
+        cur.execute("select*from students")
         record = cur.fetchall()
         for r in record:
               print(r)
